@@ -1,0 +1,179 @@
+<!--
+  File: index.html
+  Usage: Save this file as `index.html` at the root of a GitHub repo, then enable GitHub Pages (branch: main or gh-pages).
+  This is a single-file, responsive portfolio / project website suitable for GitHub Pages. Customize the content inside the HTML.
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Your Name — Portfolio</title>
+  <meta name="description" content="A clean, responsive GitHub Pages portfolio template">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#9aa4b2; --accent:#6ee7b7; --glass: rgba(255,255,255,0.04);
+      --radius:14px; --gap:18px; font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#071226 0%, #071226 60%, #081426 100%);color:#e6eef6}
+    a{color:var(--accent);text-decoration:none}
+    .container{max-width:1100px;margin:36px auto;padding:24px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:46px;height:46px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:grid;place-items:center;font-weight:700;color:#033;}
+    nav{display:flex;gap:14px;align-items:center}
+    nav a{padding:8px 12px;border-radius:10px;font-weight:600;color:var(--muted)}
+    nav a.cta{background:var(--accent);color:#042;border-radius:10px}
+
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;margin-top:36px;align-items:center}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border:1px solid rgba(255,255,255,0.04); padding:28px; border-radius:var(--radius)}
+    h1{margin:0;font-size:clamp(26px,4vw,40px);line-height:1.02}
+    p.lead{color:var(--muted);margin-top:12px;font-size:15px}
+    .actions{margin-top:18px;display:flex;gap:12px}
+    .btn{padding:10px 14px;border-radius:12px;background:var(--glass);border:1px solid rgba(255,255,255,0.03);font-weight:700}
+    .btn.primary{background:var(--accent);color:#042}
+
+    .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+    .tag{padding:8px 10px;background:rgba(255,255,255,0.03);border-radius:999px;font-weight:600;color:var(--muted);font-size:13px}
+
+    .profile-card{display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center}
+    .avatar{width:140px;height:140px;border-radius:18px;background:linear-gradient(180deg,#1f2937,#0b1220);display:grid;place-items:center;font-size:36px;font-weight:800;color:var(--accent)}
+    .stat-grid{display:flex;gap:12px;margin-top:10px}
+    .stat{padding:10px 14px;border-radius:12px;background:rgba(255,255,255,0.02);min-width:80px}
+    .projects{margin-top:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .project{padding:14px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03)}
+    .project h4{margin:0}
+    footer{margin-top:40px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .projects{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:640px){
+      nav{display:none}
+      .projects{grid-template-columns:1fr}
+      .container{padding:18px}
+      .logo{width:42px;height:42px}
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">YG</div>
+        <div>
+          <div style="font-weight:800">Your Name</div>
+          <div style="font-size:13px;color:var(--muted);margin-top:2px">Developer • Designer • Open-source</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <section class="card">
+        <h1>Hi — I'm <span style="color:var(--accent)">Your Name</span>. I build elegant, useful web apps and tools.</h1>
+        <p class="lead">Full‑stack developer with a focus on clean UI, performance and open-source. I enjoy turning complex problems into simple, beautiful interfaces.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">View projects</a>
+          <a class="btn" href="mailto:you@example.com">Email me</a>
+        </div>
+
+        <div class="tags">
+          <div class="tag">JavaScript</div>
+          <div class="tag">Python</div>
+          <div class="tag">React</div>
+          <div class="tag">Arduino</div>
+          <div class="tag">GitHub Pages</div>
+        </div>
+
+        <div id="projects" class="projects" aria-label="projects grid">
+          <article class="project">
+            <h4>Project One</h4>
+            <p style="color:var(--muted);margin-top:8px;font-size:13px">Short description of the project. Add a GitHub link or live demo.</p>
+            <div style="margin-top:10px"><a href="#">View on GitHub →</a></div>
+          </article>
+
+          <article class="project">
+            <h4>Project Two</h4>
+            <p style="color:var(--muted);margin-top:8px;font-size:13px">Short description and tech used.</p>
+            <div style="margin-top:10px"><a href="#">View on GitHub →</a></div>
+          </article>
+
+          <article class="project">
+            <h4>Project Three</h4>
+            <p style="color:var(--muted);margin-top:8px;font-size:13px">Short description and result.</p>
+            <div style="margin-top:10px"><a href="#">View on GitHub →</a></div>
+          </article>
+        </div>
+      </section>
+
+      <aside class="profile-card card">
+        <div class="avatar">YN</div>
+        <div style="font-weight:700;font-size:16px">Your Name</div>
+        <div style="color:var(--muted);font-size:13px">Based in City, Country</div>
+        <div class="stat-grid">
+          <div class="stat"><div style="font-weight:800">10+</div><div style="font-size:12px;color:var(--muted)">Projects</div></div>
+          <div class="stat"><div style="font-weight:800">4</div><div style="font-size:12px;color:var(--muted)">Years</div></div>
+        </div>
+
+        <div style="width:100%;margin-top:10px">
+          <a class="btn" href="#about" style="width:100%;display:inline-block;text-align:center">About me</a>
+        </div>
+      </aside>
+    </main>
+
+    <section id="about" style="margin-top:26px;display:grid;grid-template-columns:1fr 320px;gap:18px">
+      <div class="card">
+        <h3>About</h3>
+        <p style="color:var(--muted)">Brief bio: Replace this paragraph with a short introduction about your background, skills, and what you’re working on. Mention a couple of notable achievements or technologies you use frequently.</p>
+
+        <h4 style="margin-top:18px">Tech stack</h4>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+          <div class="tag">HTML</div><div class="tag">CSS</div><div class="tag">JavaScript</div><div class="tag">React</div><div class="tag">Node</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h4>Contact</h4>
+        <p style="color:var(--muted);font-size:14px">Want to work together? Send an email or connect on GitHub.</p>
+        <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px">
+          <a class="btn" href="mailto:you@example.com">you@example.com</a>
+          <a class="btn" href="https://github.com/your-username">@your-username</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>Made with ♥ • <a href="https://github.com">GitHub</a> • Hosted on GitHub Pages</div>
+      <div style="margin-top:6px;color:var(--muted)">© <span id="year"></span> Your Name</div>
+    </footer>
+  </div>
+
+  <script>
+    // small niceties
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Replace placeholder initials and name — quick programmatic helper
+    (function(){
+      const name = 'Your Name';
+      const initials = name.split(' ').map(s=>s[0]).slice(0,2).join('').toUpperCase();
+      document.querySelectorAll('.logo').forEach(e=>{ if(e.textContent.trim()==='YG') e.textContent = initials });
+      document.querySelectorAll('.avatar').forEach(e=>{ if(e.textContent.trim()==='YN') e.textContent = initials });
+      document.title = name + ' — Portfolio';
+      document.querySelectorAll('[href="#about"]').forEach(el=>el.addEventListener('click', (ev)=>{ ev.preventDefault(); document.getElementById('about').scrollIntoView({behavior:'smooth'}); }));
+    })();
+  </script>
+</body>
+</html>
